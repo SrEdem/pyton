@@ -1,3 +1,5 @@
+print("Hajrá Fradi")
+
 import random
 kocka1 = random.randint(1,6)
 lehetosegek = (1,2,3,4,5,6)
